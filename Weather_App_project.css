@@ -1,0 +1,57 @@
+body{
+    background-image: url(Sea.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+#myH1{
+    margin-left: 60px;
+}
+
+
+#container{
+    border: solid;
+    border-width: 2px;
+    border-color: hsl(290, 5%, 25%);
+    max-width: 350px;
+    margin: auto;
+    margin-top: 60px;
+    padding-left: 70px;
+    padding-right: 5px;
+    border-radius: 15px;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+
+#city{
+    font-size: 25px;
+    border-radius: 5px;
+    border-color: rgb(192, 178, 178);
+}
+
+
+button{
+    margin-left: 100px;
+    font-size: 20px;
+    border-style: none;
+    border-radius: 5px;
+    border-color: hsl(160, 46%, 73%);
+    background-color: hsl(240, 67%, 63%);
+    cursor: pointer;
+}
+
+
+button:hover{
+    background-color: hsl(187, 80%, 28%);
+}
+
+button:active{
+    background-color: hsla(187, 96%, 19%, 0.911);
+}
+
+
+#myResult{
+    margin-left: 20px;
+    font-size: 25px;
+}
